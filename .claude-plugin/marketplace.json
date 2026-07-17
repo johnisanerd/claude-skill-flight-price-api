@@ -1,0 +1,22 @@
+{
+  "name": "claude-skill-flight-price-api",
+  "owner": {
+    "name": "John Cole",
+    "email": "29712567+johnisanerd@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Current airfares by route with price insights, via the Apify Google Flights Actor.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apify-flight-price-api",
+      "source": "./apify-flight-price-api",
+      "skills": "./",
+      "description": "Collect current airfares by route and date with price insights (lowest price, price level, typical range), ready to compare across dates, export, or poll on a schedule with bounded cost.",
+      "keywords": ["apify", "flight-prices", "airfare", "google-flights", "price-monitoring", "travel", "json", "mcp", "claude"],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    }
+  ]
+}
