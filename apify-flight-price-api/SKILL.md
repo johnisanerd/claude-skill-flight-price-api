@@ -6,6 +6,7 @@ author_url: https://github.com/johnisanerd
 license: MIT
 metadata:
   version: "1.0"
+  keywords: "flight price api, flight price tracking, airfare api, flight fare data, price monitoring, google flights, apify"
 ---
 
 # Flight Price API: Current Airfares by Route
