@@ -11,7 +11,6 @@ The primary Actor for this skill, plus travel Actors worth chaining. The agent r
 | User intent | Actor ID | Notes |
 |-------------|----------|-------|
 | Hotel prices for the same trip | `johnvc/google-hotels-search-scraper` | Fare + stay budget in one report. |
-| Cheapest destinations from a home airport | `johnvc/google-travel-explore-api` | Budget-first destination feed. |
 | Full flight detail beyond fares | same Actor, see the Google Flights API skill | Booking links, multi-city, filters. |
 
 ## How to extend
